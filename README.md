@@ -1,7 +1,9 @@
 ## Hi there 👋
 - My name is Justin and I'm a Computer Science student at Carleton University!
-- I have experience in Python, Java, C/C++, JS/TS, and SQL/MongoDB
-- check out my portfolio website: https://justindaludado.com/
+- I have experience in Python, Java, C/C++, JS/TS, Swift, and Go!
+- I've also used SQLite, PostgreSQL and MongoDB
+- I'm currently interested in iOS Development with SwiftUI, as well as Reinforcement Learning!
+- Check out my portfolio website: https://justindaludado.com/
 <!--
 **justindal/justindal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
