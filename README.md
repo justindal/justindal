@@ -11,6 +11,6 @@ I'm Justin, a Computer Science student at Carleton University focused on cyberse
 **Tech that I've worked with:**
 - Languages: Python, Java, C/C++, JS/TS, Swift, Go
 - Databases: PostgreSQL, SQLite, MongoDB
-- Interests: application & systems security, embedded software, post-quantum cryptography
+- Interests: application & systems security, embedded software, cryptography, machine learning, mobile development
 
 Check out my portfolio site: [https://justindaludado.com/]()
