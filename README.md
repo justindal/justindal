@@ -13,4 +13,4 @@ I'm Justin, a Computer Science student at Carleton University focused on cyberse
 - Databases: PostgreSQL, SQLite, MongoDB
 - Interests: application & systems security, embedded software, cryptography, machine learning, mobile development
 
-Check out my portfolio site: [https://justindaludado.com/]()
+Check out my portfolio site: https://justindaludado.com/
