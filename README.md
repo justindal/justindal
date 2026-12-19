@@ -1,9 +1,9 @@
 # Hello!
 
-I'm Justin, a Computer Science student at Carleton University focused on cybersecurity and building secure and meaningful software.
+i'm justin, a computer science student at Carleton University and i like building software!
 
 **What I've been working on:**
-- **terra**: a mini planet where RL agents coexist and coevolve 
+- **terra**: a mini planet where RL agents coexist and evolve 
 - **to.overnight**: toronto shelter occupancy predictions and resources 
 - **Gymnazo**: a swift library for experimenting with reinforcement learning
 - **redesigned moonlight client**: new ui and optimizations
